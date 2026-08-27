@@ -1,4 +1,8 @@
-Welcome to the midchip wiki!
+<p align="center">
+  <img src="https://github.com/turtledevv/midchip/blob/main/assets/midchip-banner.png?raw=true" alt="midchip">
+</p>
 
-There's nothing here at the moment, but I'm working on creating some tutorials/documentation here soon!
-Please be patient, thanks!
+# Welcome to the midchip wiki!
+
+**There's nothing here at the moment, but I'm working on creating some tutorials/documentation here soon!**<br>
+_Please be patient, thanks!_
